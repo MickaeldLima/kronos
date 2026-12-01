@@ -13,12 +13,12 @@ app.register_blueprint(login_blueprint)     # Registrando rota login.
 
 # Configura as credenciais do servidor de e-mail (no caso é o Gmail)
 app.config.from_mapping({
-    'MAIL_SERVER': 'smtp.gmail.com',                    # SMTP do G-mail
-    'MAIL_PORT': 587,                                   # Porta
-    'MAIL_USE_TLS': True,                               # Criptografia ativa
-    'MAIL_USERNAME': 'kronos.sistema@gmail.com',        # Email utilizado para envio
-    'MAIL_PASSWORD': 'waux rhgh htqf morq',             # Senha, no caso utilizando senha de aplicativo do google
-    'MAIL_DEFAULT_SENDER': 'kronos.sistema@gmail.com'   # Email padrão
+    'MAIL_SERVER': 'smtp.gmail.com',
+    'MAIL_PORT': 587,
+    'MAIL_USE_TLS': True,
+    'MAIL_USERNAME': os.getenv('MAIL_USERNAME'),
+    'MAIL_PASSWORD': os.getenv('MAIL_PASSWORD'),
+    'MAIL_DEFAULT_SENDER': os.getenv('MAIL_USERNAME')
 })
 
 mail = Mail(app)                            # Inicializa o Mail com as configurações

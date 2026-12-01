@@ -30,13 +30,13 @@ MTP nº 671/2021).
 |---|---|
 | ![Registro de ponto](docs/screenshots/p16_img1.png) | ![Login](docs/screenshots/p17_img1.png) |
 
-| Recuperação de senha | Tela de colaborador |
+| Recuperação de senha | Teste de login válido |
 |---|---|
-| ![Recuperar senha](docs/screenshots/p17_img2.png) | ![Colaborador](docs/screenshots/p27_img1.png) |
+| ![Recuperar senha](docs/screenshots/p17_img2.png) | ![Teste login](docs/screenshots/p33_img1.png) |
 
-| Teste de login válido | QR Code de demonstração |
-|---|---|
-| ![Teste login](docs/screenshots/p33_img1.png) | ![QR Code](docs/screenshots/p42_img1.png) |
+| QR Code de demonstração |
+|---|
+| ![QR Code](docs/screenshots/p42_img1.png) |
 
 ## Requisitos não funcionais atendidos
 

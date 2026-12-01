@@ -1,39 +1,22 @@
 # kronos
 
-# Instalar requirements
+Sistema web desenvolvido em **Flask (Python)** com módulos de login, administração e ponto.
 
+## Stack
+- Python / Flask
+- Flask-SQLAlchemy, Flask-Login
+- PyMySQL
+- python-dotenv
+
+## Como rodar
+
+```bash
 pip install -r requirements.txt
-
-# Bibliotecas para instalar:
-
-pip install flask
-
-pip install pymysql
-
-pip install flask_sqlalchemy
-
-pip install python-dotenv
-
-pip install flask-login
-
-
-
-# Comando para iniciar Servidor para testes:
-
 python -m flask run --debug
+```
 
-# Comandos para salvar:
+## Créditos
+- **Mickael Gomes de Lima** — desenvolvimento (~80%)
+- **Talita** ([@talitecm](https://github.com/talitecm)) — co-desenvolvimento
 
-pip freeze > requirements.txt
-
-git add .
-
-git commit -m "nome"
-
-git push
-
-
-
-# Obs.: 
-se der erro e tiver a certeza que o codespace mais atualizado é o que está se trabalhando rodar o comando:
-git push origin main --force
+Projeto acadêmico (escola).

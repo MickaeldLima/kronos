@@ -47,7 +47,7 @@ MTP nº 671/2021).
 - Johnvitor Gomes Lopes
 
 **Orientador:** Prof. Stanley de Oliveira Souza
-**Coorientador:** Prof. Alisson Araújo de Lima
+**Coorientador:** Prof. Alisson Araújo de Lima — [@alissonadl](https://github.com/alissonadl)
 
 ## Documentação
 
